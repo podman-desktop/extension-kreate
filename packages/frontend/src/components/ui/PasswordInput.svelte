@@ -1,7 +1,7 @@
 <script lang="ts">
 import { faEye, faEyeSlash } from '@fortawesome/free-regular-svg-icons';
 import { Input } from '@podman-desktop/ui-svelte';
-import { createEventDispatcher, onMount } from 'svelte';
+import { onMount } from 'svelte';
 import Fa from 'svelte-fa';
 
 export let id: string;
@@ -11,18 +11,13 @@ export let readonly: boolean = false;
 
 let element: HTMLInputElement;
 
-const dispatch = createEventDispatcher();
-
 onMount(() => {
   element.type = 'password';
 });
 
-// show/hide if the parent doesn't override
-async function onShowHide(): Promise<void> {
-  if (dispatch('toggleShowHide', { cancelable: true })) {
-    passwordHidden = !passwordHidden;
-    element.type = passwordHidden ? 'password' : 'text';
-  }
+function onShowHide(): void {
+  passwordHidden = !passwordHidden;
+  element.type = passwordHidden ? 'password' : 'text';
 }
 </script>
 

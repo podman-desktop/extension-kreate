@@ -21,7 +21,6 @@ function deleteValue(index: number) {
 
 function addValue() {
   values.push('');
-  values = values;
 }
 
 function onFileChange(value: string, i: number) {

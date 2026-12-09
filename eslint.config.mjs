@@ -39,7 +39,6 @@ const compat = new FlatCompat({
 const TYPESCRIPT_PROJECTS = ['packages/*/tsconfig.json'];
 
 export default [
-  ...podmanDesktop,
   {
     ignores: [
       '*.config.*js',
@@ -54,6 +53,8 @@ export default [
   },
   js.configs.recommended,
   ...typescriptLint.configs.recommended,
+  // Apply the shared Svelte parser after the TypeScript preset's default parser.
+  ...podmanDesktop,
   sonarjs.configs.recommended,
   ...fixupConfigRules(compat.extends('plugin:import/recommended', 'plugin:import/typescript')),
   {

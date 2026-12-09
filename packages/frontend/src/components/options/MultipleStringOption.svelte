@@ -19,7 +19,6 @@ function deleteValue(index: number) {
 
 function addValue() {
   values.push('');
-  values = values;
 }
 
 function onInputChange(event: Event, i: number) {

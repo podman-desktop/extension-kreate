@@ -21,7 +21,7 @@ onMount(() => {
 });
 </script>
 
-<Route path="/*" breadcrumb="Kreate" isAppMounted={isMounted} let:meta>
+<Route path="/*" breadcrumb="Kreate" isAppMounted={isMounted}>
   <main class="flex flex-col w-screen h-screen overflow-hidden bg-[var(--pd-content-bg)]">
     <div class="flex flex-row w-full h-full overflow-hidden">
       <Route path="/" breadcrumb="Kreate">

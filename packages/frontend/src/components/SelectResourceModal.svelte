@@ -15,7 +15,7 @@ onMount(async () => {
   errorMessage = undefined;
   try {
     allResources = await kreateApiClient.fetchAllResources();
-  } catch (error) {
+  } catch {
     errorMessage = 'Error loading resources. Please verify that the current context is accessible.';
   } finally {
     loadingResources = false;
