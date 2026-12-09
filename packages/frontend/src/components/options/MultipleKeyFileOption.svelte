@@ -22,7 +22,6 @@ function deleteEnvVariable(index: number) {
 
 function addEnvVariable() {
   keyValues.push({ key: '', value: '' });
-  keyValues = keyValues;
 }
 
 function onKeyChange(event: Event, i: number) {

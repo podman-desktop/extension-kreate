@@ -84,7 +84,7 @@ function onResourceSelected(resource: Resource): void {
 
 <div class="flex flex-row items-center w-full space-x-4">
   <label for="resource">Resource to create: </label>
-  {#if commands && commands.length}
+  {#if commands?.length}
     <Dropdown
       id="resource"
       options={[
@@ -96,7 +96,7 @@ function onResourceSelected(resource: Resource): void {
         { label: 'other...', value: 'other...' },
       ]}
       onChange={onCommandChange} />
-    {#if subcommands && subcommands.length}
+    {#if subcommands.length}
       <Dropdown
         id="subresource"
         options={[

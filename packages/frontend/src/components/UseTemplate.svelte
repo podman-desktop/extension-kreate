@@ -4,7 +4,6 @@ import { Button, FormPage } from '@podman-desktop/ui-svelte';
 import { router } from 'tinro';
 import ResourceSelector from './ResourceSelector.svelte';
 import type { CommandDetails } from '/@shared/src/models/CommandDetails';
-import { tick } from 'svelte';
 import Form from './Form.svelte';
 import { yamlContent } from '../stores/yamlContent';
 import type { Resource } from '/@shared/src/KreateApi';
