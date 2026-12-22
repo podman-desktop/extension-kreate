@@ -68,7 +68,7 @@
   },
   "dependencies": {
     "@kubernetes/client-node": "2.0.3",
-    "@scalar/openapi-parser": "^0.29.37",
+    "@scalar/openapi-parser": "^0.29.38",
     "js-yaml": "^5.2.0",
     "zod": "^4.6.7"
   },
