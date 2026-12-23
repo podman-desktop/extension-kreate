@@ -252,8 +252,8 @@ importers:
         specifier: ^17.15.0
         version: 17.15.0
       openapi-types:
-        specifier: ^13.0.1
-        version: 13.0.1
+        specifier: ^13.1.1
+        version: 13.1.1
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
@@ -2496,8 +2496,8 @@ packages:
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
 
-  openapi-types@13.0.1:
-    resolution: {integrity: sha512-xqfomsiHao371drPjCEmx+nTxDzPBHIlBqt/06LoO6VeSpc+910Caot8QQO3zhlLgcl1o/ghVn+ACqB40rgoUQ==}
+  openapi-types@13.1.1:
+    resolution: {integrity: sha512-t5nEPDFpCBY0Sz0MwZ+D8W0u/cOuYJ/xuN9RnUv76yFyKHE3b+dA//UMqJcc2wy4g+AEwcTOpdke5CLs20GddA==}
 
   openid-client@6.8.7:
     resolution: {integrity: sha512-gtKthNu7evSBvTdrrlHb4F3Fi9dcwlb5QaITlCs+9mfpvuOi0Q3qtBf5+iY4sEP8hy1qCoAdxBNPDcmZeVSDzQ==}
@@ -5181,7 +5181,7 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
-  openapi-types@13.0.1: {}
+  openapi-types@13.1.1: {}
 
   openid-client@6.8.7:
     dependencies:
